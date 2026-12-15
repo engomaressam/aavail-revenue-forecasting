@@ -91,6 +91,10 @@ I first built this in September 2025. Re-running it to publish it showed problem
 
 Kept from the first version: the ingestion module (with the fix) and its tests, the Docker approach, and the choice of a 30-day target from the last 30 days.
 
+## License
+
+MIT. See `LICENSE`. IBM's AAVAIL data is not included; it stays in IBM's repository.
+
 ---
 
 Omar Essam El Sherbiny · [omaressam.web.app](https://omaressam.web.app) · [LinkedIn](https://www.linkedin.com/in/omar-essam-el-sherbiny-b602279b/)
